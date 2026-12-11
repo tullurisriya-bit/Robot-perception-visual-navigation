@@ -2,7 +2,7 @@
 
 A robot sits in a maze it has never driven. It gets a 320×240 camera frame each step, four photos taken at the goal, and recorded exploration drives. It must drive to the goal pose and check in, scored on distance, heading and path efficiency (SPL).
 
-This repo holds my grid-based agent for the **NYU ROB-GY 6203 Robot Perception** Visual Navigation Challenge (Prof. Chen Feng, AI4CE Lab). It was built as Team 10 with Shengxiang Jia. The course starter kit is [ai4ce/vis_nav_player](https://github.com/ai4ce/vis_nav_player).
+This repo holds my grid-based agent for the **NYU ROB-GY 6203 Robot Perception** Visual Navigation Challenge (Prof. Chen Feng, AI4CE Lab).  The course starter kit is [ai4ce/vis_nav_player](https://github.com/ai4ce/vis_nav_player).
 
 ## Results
 
