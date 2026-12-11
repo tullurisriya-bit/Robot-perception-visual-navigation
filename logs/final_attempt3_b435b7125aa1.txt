@@ -1,0 +1,43 @@
+exploration data: data/8869523a7415
+23277 frames from 3 drives
+graph: 23277 nodes, 354658 edges
+map: using the grid-SLAM trajectory
+grid: 409 passages driven through by the exploration robot
+grid: 469 passages, 482 walls known
+checking your agent on a sample frame...
+goal: no album image matches the goal photos
+start: 0 feature matches with drive 0's first images
+check-in test: goal-photo matches [0, 0, 0, 0] -> LOW (try 0)
+goal search: matches [0, 0, 0, 0] too low here; trying 4 spots nearby
+asking https://visual-navigation-challenge-api.ai4ce.dev about challenge 
+8869523a7415...
+reserving a session...
+╭─ session ────────────────────────────────────────────────────────────────────╮
+│ Final challenge                                                              │
+│ attempt 3 of 3  ·  session b435b7125aa1  ·  connect within 15 min            │
+│                                                                              │
+│ follow it live:                                                              │
+│ https://visual-navigation-challenge.ai4ce.dev/challenges/8869523a7415/attemp │
+│ ts/b435b7125aa1                                                              │
+│                                                                              │
+│ when you are done, submit your report:                                       │
+│ https://visual-navigation-challenge.ai4ce.dev/challenges/8869523a7415#report │
+╰──────────────────────────────────────────────────────────────────────────────╯
+connecting to the simulator...
+goal: 3 alternative place(s): (5.50, 0.39) 5 preds, (6.31, 4.00) 4 preds, (7.00, 4.84) 2 preds
+goal: main candidate backed by 4/4 goal photos; alternatives by 2/4, 2/4, 1/4
+goal: 25/39 predictions agree (support 855) -> (6.55, 4.41), room (32, 22), heading 174 deg
+start: 58 feature matches with drive 0's first images
+check-in test: goal-photo matches [33, 15, 7, 23] -> OK (try 0)
+╭─ result ─────────────────────────────────────────────────────────────────────╮
+│ PERFECT   6 / 10 pts   ·   attempt 3 of 3                                    │
+│ Distance 3   Heading 3   SPL 0                                               │
+│ 0.05 m from the goal · 2° off heading · 3,208 steps · SPL 0.29               │
+╰──────────────────────────────────────────────────────────────────────────────╯
+185 round trips · median 27.1 ms (server 1.7 ms, network 25.2 ms) · your code 
+31.1 ms per step
+╭─ one more thing ─────────────────────────────────────────────────────────────╮
+│ Your run is recorded. Now submit your report:                                │
+│                                                                              │
+│ https://visual-navigation-challenge.ai4ce.dev/challenges/8869523a7415#report │
+╰──────────────────────────────────────────────────────────────────────────────╯

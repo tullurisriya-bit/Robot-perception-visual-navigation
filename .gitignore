@@ -1,0 +1,13 @@
+# Credentials (course API key) - never commit
+.env
+# Downloaded exploration data and built map caches (hundreds of MB)
+/data/
+/cache/
+# Python / tools
+__pycache__/
+*.py[oc]
+.venv
+.ruff_cache/
+.pytest_cache/
+*.log
+.DS_Store
